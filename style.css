@@ -505,32 +505,6 @@ body {
     
 }
 
-/* .footer{
-    padding: 20px;
-    display: flex;
-    background-color: rgb(230, 230, 230);
-    gap: 20px;
-    justify-content: space-between;
-    
-   
-}
-.footer_details{
-    display: flex;
-    gap: 20px;
-}
-.footer_details h3{
-    padding: 2px;
-    margin-bottom: 3px;
-}
-.footer-section a{
-    text-decoration: none;
-    color: black;
-    padding: 2px;
-    margin: 2px;
-}
-.footer-section a :hover{
-    border-bottom: solid black  1px;
-} */
  .footer {
   background-color: #f5f5f5;
   padding: 40px 20px;
